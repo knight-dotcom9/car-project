@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where.exe claude *)",
+      "Bash(cmd.exe /c \"where claude\")",
+      "Bash(powershell *)",
+      "Bash(pythonw *)",
+      "Bash(wscript.exe *)",
+      "Bash(cmd.exe /c \"dir /s /b \\\\\"%LOCALAPPDATA%\\\\Microsoft\\\\Windows\\\\Start Menu\\\\\" 2>nul | findstr /i claude\")",
+      "Bash(chmod +x ~/bin/claude)",
+      "Bash(git --version)",
+      "Bash(git config *)",
+      "Bash(gh --version)",
+      "Read(//c/Users/99712/**)",
+      "Bash(ssh-keygen *)",
+      "Bash(ssh *)",
+      "Bash(gh auth *)",
+      "Bash(where gh *)",
+      "Bash(conda run *)",
+      "Bash(pip show *)",
+      "Bash(conda install *)",
+      "Bash(git remote set-url *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(rm -f \"D:/car/.git/index.lock\")",
+      "Bash(git reset *)",
+      "Bash(rm -f .git/index.lock)",
+      "Bash(git check-ignore *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" --connect-timeout 5 https://github.com)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" --connect-timeout 5 https://gitee.com)"
+    ]
+  }
+}

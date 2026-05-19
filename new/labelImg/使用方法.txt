@@ -1,0 +1,4 @@
+环境要求python3
+在此目录下运行python labelImg.py
+缺什么用pip装
+

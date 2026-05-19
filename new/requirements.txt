@@ -1,0 +1,110 @@
+absl-py==1.1.0
+astor==0.8.1
+astroid==2.11.7
+backcall==0.2.0
+brotlipy==0.7.0
+cachetools==5.2.0
+certifi @ file:///C:/Windows/TEMP/abs_e9b7158a-aa56-4a5b-87b6-c00d295b01fanefpc8_o/croots/recipe/certifi_1655968940823/work/certifi
+cffi @ file:///C:/ci_310/cffi_1642682485096/work
+charset-normalizer @ file:///tmp/build/80754af9/charset-normalizer_1630003229654/work
+click==7.1.2
+colorama==0.4.5
+cryptography @ file:///C:/ci/cryptography_1652101770956/work
+cycler==0.11.0
+Cython==0.29.30
+decorator==5.1.1
+dill==0.3.5.1
+easygui==0.98.3
+fonttools==4.34.4
+google-auth==2.9.1
+google-auth-oauthlib==0.4.6
+grpcio==1.47.0
+idna @ file:///tmp/build/80754af9/idna_1637925883363/work
+imageio==2.19.5
+importlib-metadata==4.12.0
+ipython==7.34.0
+isort==5.10.1
+jedi==0.18.1
+kiwisolver==1.4.4
+lazy-object-proxy==1.7.1
+lxml==4.9.1
+Markdown==3.4.1
+matplotlib==3.5.2
+matplotlib-inline==0.1.3
+mccabe==0.7.0
+mkl-fft==1.3.1
+mkl-random @ file:///C:/ci/mkl_random_1626186163140/work
+mkl-service==2.4.0
+MouseInfo==0.1.3
+natsort==8.1.0
+networkx==2.6.3
+numpy==1.21.6
+oauthlib==3.2.0
+opencv-python==4.6.0.66
+opt-einsum==3.3.0
+packaging==21.3
+paddle-bfloat==0.1.7
+paddlepaddle-gpu==2.3.1.post116
+pandas==1.3.5
+parso==0.8.3
+pickleshare==0.7.5
+Pillow==9.2.0
+platformdirs==2.5.2
+prompt-toolkit==3.0.30
+protobuf==3.19.4
+psutil==5.9.1
+pyasn1==0.4.8
+pyasn1-modules==0.2.8
+PyAutoGUI==0.9.53
+pycparser @ file:///tmp/build/80754af9/pycparser_1636541352034/work
+PyGetWindow==0.0.9
+Pygments==2.12.0
+pylint==2.14.5
+PyMsgBox==1.0.9
+pyOpenSSL @ file:///opt/conda/conda-bld/pyopenssl_1643788558760/work
+pyparsing==3.0.9
+pyperclip==1.8.2
+PyQt5==5.15.4
+pyqt5-plugins==5.15.4.2.2
+PyQt5-Qt5==5.15.2
+PyQt5-sip==12.11.0
+pyqt5-tools==5.15.4.3.2
+PyRect==0.2.0
+PyScreeze==0.1.28
+PySocks @ file:///C:/ci/pysocks_1594394709107/work
+python-dateutil==2.8.2
+python-dotenv==0.20.0
+pytweening==1.0.4
+pytz==2022.1
+PyWavelets==1.3.0
+PyYAML==6.0
+qt5-applications==5.15.2.2.2
+qt5-tools==5.15.2.1.2
+requests @ file:///C:/ci/requests_1657735288441/work
+requests-oauthlib==1.3.1
+rsa==4.8
+scikit-image==0.19.3
+scipy==1.7.3
+seaborn==0.11.2
+six @ file:///tmp/build/80754af9/six_1644875935023/work
+strsimpy==0.2.1
+tensorboard==2.9.1
+tensorboard-data-server==0.6.1
+tensorboard-plugin-wit==1.8.1
+tensorboardX==2.5.1
+tifffile==2021.11.2
+tomli==2.0.1
+tomlkit==0.11.1
+torch==1.11.0
+torchaudio==0.11.0
+torchvision==0.12.0
+tqdm==4.64.0
+traitlets==5.3.0
+typed-ast==1.5.4
+typing-extensions==4.3.0
+urllib3 @ file:///C:/ci/urllib3_1650639842077/work
+wcwidth==0.2.5
+Werkzeug==2.1.2
+win-inet-pton @ file:///C:/ci/win_inet_pton_1605306165655/work
+wincertstore==0.2
+zipp==3.8.1
